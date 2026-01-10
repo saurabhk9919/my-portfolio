@@ -7,6 +7,12 @@
   font-family: Saira,sans-serif;
 }
 
+/* Fallback body styles to avoid white background on mobile */
+body {
+  background-color: #1a1a1a; /* matches dark-100 */
+  color: #f3f4f6; /* near gray-100 */
+}
+
 @theme{
   --color-dark-100:#1a1a1a;
   --color-dark-200:#1f1f1f;

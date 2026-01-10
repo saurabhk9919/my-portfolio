@@ -9,9 +9,9 @@ const ProjectCard = ({ title, description, image, tech }) => {
     <p className='text-gray-400 mb-4'>{description}</p>
     <div className='flex flex-wrap gap-2 mb-4'>
         {tech.map((item, index)=>(
-            <span key={index} className='px-3 py-1 bg-dark-400 rounded-full text sm'>
-                {item}
-            </span>
+          <span key={index} className='px-3 py-1 bg-dark-400 rounded-full text-sm'>
+            {item}
+          </span>
         ))}
     </div>
     <div className='flex gap-2'>
