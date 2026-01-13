@@ -1,6 +1,5 @@
 import { FaLightbulb, FaPaintBrush, FaCode, FaReact, FaServer, FaMobileAlt, FaTools, FaNodeJs, FaStripe, FaVuejs, FaFire, FaDatabase, FaCloud, FaRobot } from 'react-icons/fa';
 
-import profileImg from '../assets/profile.avif';
 import myimg from '../assets/myimg.png';
 import projectImg1 from '../assets/project1.avif';
 import projectImg2 from '../assets/project2.avif';
@@ -11,7 +10,6 @@ import projectImg6 from '../assets/project6.avif';
 
 
 export const assets = {
-    profileImg,
     myimg,
 }
 

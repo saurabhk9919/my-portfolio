@@ -3,7 +3,7 @@ import React from 'react'
 const ProjectCard = ({ title, description, image, tech }) => {
   return (
     <div className='bg-dark-300 rounded-2xl p-6 hover:-translate-y-2 transition-transform duration-300 shadow-md cursor-pointer'>
-        <img src={image} alt={title} className='w-full h-48 object-cover rounded-lg mb-4' />
+        <img src={image} alt={title} loading='lazy' className='w-full h-48 object-cover rounded-lg mb-4' />
 <div className='p-6'>
     <h3 className='text-xl font-semibold mb-2'>{title}</h3>
     <p className='text-gray-400 mb-4'>{description}</p>
