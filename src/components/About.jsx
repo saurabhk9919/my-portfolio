@@ -10,11 +10,11 @@ const About = () => {
       transition={{ duration: 0.6, ease: 'easeOut' }}
       viewport={{ once: true }}
       id='about'
-      className='py-20 bg-dark-200'
+      className='py-20 bg-gradient-to-b from-dark-200 to-dark-100'
     >
       <div className='container mx-auto px-6'>
         <h2 className='text-3xl font-bold text-center mb-4'>
-          About <span className='text-purple'>Me</span>
+          About <span className='gradient-text'>Me</span>
         </h2>
 
         <p className='text-gray-400 text-center max-w-3xl mx-auto mb-16'>
@@ -54,7 +54,7 @@ const About = () => {
                 {aboutInfo.map((item, index) => (
                   <div
                     key={index}
-                    className='bg-dark-300 rounded-2xl p-6 transition-transform duration-100 hover:-translate-y-2 shadow-md cursor-pointer'
+                    className='bg-gradient-to-br from-dark-300 to-dark-400 rounded-2xl p-6 transition-transform duration-300 hover:-translate-y-3 hover:shadow-2xl hover:shadow-purple/50 shadow-lg cursor-pointer border border-purple/40'
                   >
                     <div className='text-purple mb-4 text-4xl'>
                       <item.icon />

@@ -12,11 +12,11 @@ const Projects = () => {
       transition={{ duration: 0.5, ease: 'easeOut' }}
       viewport={{ once: true, amount: 0.1 }}
       id='projects'
-      className='py-20 bg-dark-200'
+      className='py-20 bg-gradient-to-b from-dark-100 to-dark-200'
     >
       <div className='container mx-auto px-6'>
         <h2 className='text-3xl font-bold text-center mb-5'>
-          My <span className='text-purple'>Projects</span>
+          My <span className='gradient-text'>Projects</span>
         </h2>
 
         <p className='text-gray-400 text-center max-w-2xl mx-auto mb-16'>
@@ -29,7 +29,7 @@ const Projects = () => {
           ))}
         </div>
         <div className='text-center mt-12'>
-          <a href="#" className='inline-flex items-center px-6 py-3 border border-purple-600 rounded-lg font-medium hover:bg-purple-700 transition duration-300'>
+          <a href="#" className='inline-flex items-center px-8 py-3 bg-gradient-to-r from-purple to-purple-light rounded-lg font-medium hover:shadow-lg hover:shadow-purple/70 transition duration-300 text-white'>
             <span>
               View More Projects
             </span>

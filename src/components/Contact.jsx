@@ -13,10 +13,10 @@ const Contact = () => {
       transition={{ duration: 1, ease: 'easeOut' }} 
       viewport={{ once: false, amount: 0.2 }}
       id='contact'
-      className='py-20 bg-dark-100'>
+      className='py-20 bg-gradient-to-b from-dark-200 to-dark-100'>
         <div className='container mx-auto px-6'>
          <h2 className='text-3xl font-bold text-center mb-4'>
-                Get in <span className='text-purple'>Touch</span> 
+                Get in <span className='gradient-text'>Touch</span> 
          </h2>
           <p className='text-gray-400 text-center max-w-2xl mx-auto mb-16'>
                 I'm currently open to new opportunities and collaborations. Feel free to reach out to me via the contact form below or through my social media channels.
@@ -26,17 +26,17 @@ const Contact = () => {
   <form className='space-y-6'>
     <div>
       <label htmlFor="name" className='block text-gray-300 mb-2'>Your Name</label>
-      <input type="text" id="name" className='w-full px-4 py-2 bg-dark-200 border border-gray-700 rounded-lg text-gray-300 focus:outline-none focus:border-purple' placeholder='Enter your name'/>
+      <input type="text" id="name" className='w-full px-4 py-3 bg-dark-300/60 border border-purple/50 rounded-lg text-gray-300 placeholder-gray-500 focus:outline-none focus:border-purple focus:ring-2 focus:ring-purple/50 transition duration-300' placeholder='Enter your name'/>
     </div>
     <div>
       <label htmlFor="email" className='block text-gray-300 mb-2'>Your Email</label>
-      <input type="email" id="email" className='w-full px-4 py-2 bg-dark-200 border border-gray-700 rounded-lg text-gray-300 focus:outline-none focus:border-purple' placeholder='Enter your email'/>
+      <input type="email" id="email" className='w-full px-4 py-3 bg-dark-300/60 border border-purple/50 rounded-lg text-gray-300 placeholder-gray-500 focus:outline-none focus:border-purple focus:ring-2 focus:ring-purple/50 transition duration-300' placeholder='Enter your email'/>
     </div>
     <div>
       <label htmlFor="message" className='block text-gray-300 mb-2'>Your Message</label>
-      <textarea id="message" rows="5" className='w-full px-4 py-2 bg-dark-200 border border-gray-700 rounded-lg text-gray-300 focus:outline-none focus:border-purple' placeholder='Enter your message'></textarea>
+      <textarea id="message" rows="5" className='w-full px-4 py-3 bg-dark-300/60 border border-purple/50 rounded-lg text-gray-300 placeholder-gray-500 focus:outline-none focus:border-purple focus:ring-2 focus:ring-purple/50 transition duration-300' placeholder='Enter your message'></textarea>
     </div>
-    <button type="submit" className='w-full px-6 py-3 bg-purple text-white rounded-lg hover:bg-purple/90 transition-colors duration-300'>
+    <button type="submit" className='w-full px-6 py-3 bg-gradient-to-r from-purple to-purple-light text-white rounded-lg hover:shadow-lg hover:shadow-purple/70 transition-all duration-300 font-medium'>
       Send Message
     </button>
   </form>
@@ -78,19 +78,19 @@ const Contact = () => {
     <div className='flex space-x-4'>
    
     <a href="#" className='w-12 h-12 rounded-full
-     bg-dark-300 flex items-center justify-center text-purple hover:bg-purple hover:text-white
+     bg-dark-300/60 border border-purple/50 flex items-center justify-center text-purple hover:bg-purple hover:text-white
      transition duration-300'>
       <FaGithub />
     </a>
 
      <a href="#" className='w-12 h-12 rounded-full
-     bg-dark-300 flex items-center justify-center text-orange-400 hover:bg-orange-400 hover:text-white
+     bg-dark-300/60 border border-purple/50 flex items-center justify-center text-purple-light hover:bg-gradient-to-r hover:from-purple hover:to-purple-light hover:text-white
      transition duration-300'>
       <FaLinkedinIn />
     </a>
 
      <a href="#" className='w-12 h-12 rounded-full
-     bg-dark-300 flex items-center justify-center text-purple hover:bg-purple hover:text-white
+     bg-dark-300/60 border border-purple/50 flex items-center justify-center text-purple hover:bg-purple hover:text-white
      transition duration-300'>
       <FaX />
     </a>

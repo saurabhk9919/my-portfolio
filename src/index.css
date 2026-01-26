@@ -9,24 +9,26 @@
 
 /* Fallback body styles to avoid white background on mobile */
 body {
-  background-color: #1a1a1a; /* matches dark-100 */
+  background-color: #0c101a; /* matches dark-100 */
   color: #f3f4f6; /* near gray-100 */
 }
 
 @theme{
-  --color-dark-100:#1a1a1a;
-  --color-dark-200:#1f1f1f;
-  --color-dark-300:#2d2d2d;
-  --color-dark-400:#3d3d3d;
-  --color-purple:#8B5CF6;
-  --color-pink:#EC4899;
-  --color-blue:#3B82F6; 
+  --color-dark-100:#0c101a;
+  --color-dark-200:#121827;
+  --color-dark-300:#182034;
+  --color-dark-400:#1f2942;
+  --color-purple:#4f8bff; /* sapphire accent */
+  --color-purple-light:#7fb4ff;
+  --color-purple-dark:#2f6ad8;
+  --color-pink:#5cf0d5; /* mint highlight */
+  --color-blue:#82aaff; 
 }
 
 
 .typewriter{
   overflow: hidden; 
-  border-right: .15em solid #8B5CF6; 
+  border-right: .15em solid #4f8bff; 
   white-space: nowrap;
   width:0;
   animation: typing 3.5s steps(40, end)forwards, blink-caret .75s step-end 4;
@@ -38,5 +40,158 @@ body {
 
 @keyframes blink-caret {
   from, to { border-color: transparent }
-  50% { border-color: #8B5CF6; }
+  50% { border-color: #4f8bff; }
+}
+
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: #4f8bff #182034;
+}
+
+/* Scrollbar styling for webkit browsers */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #182034;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, #4f8bff, #7fb4ff);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(to bottom, #7fb4ff, #4f8bff);
+}
+
+/* Gradient text animation */
+@keyframes gradient-shift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+.gradient-text {
+  background: linear-gradient(120deg, #4f8bff, #5cf0d5);
+  background-size: 200% 200%;
+  animation: gradient-shift 10s ease infinite;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Floating animation */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+}
+
+.float {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Pulse glow animation */
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 12px rgba(79, 139, 255, 0.25); }
+  50% { box-shadow: 0 0 22px rgba(92, 240, 213, 0.4); }
+}
+
+.pulse-glow {
+  animation: pulse-glow 2.6s ease-in-out infinite;
+}
+
+/* Shimmer effect */
+@keyframes shimmer {
+  0% { background-position: -1000px 0; }
+  100% { background-position: 1000px 0; }
+}
+
+.shimmer {
+  background: linear-gradient(90deg, #4f8bff 0%, #5cf0d5 50%, #4f8bff 100%);
+  background-size: 900px 100%;
+  animation: shimmer 3s linear infinite;
+}
+
+/* Slide in animations */
+@keyframes slide-in-left {
+  from {
+    opacity: 0;
+    transform: translateX(-100px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slide-in-right {
+  from {
+    opacity: 0;
+    transform: translateX(100px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.slide-in-left {
+  animation: slide-in-left 0.6s ease-out;
+}
+
+.slide-in-right {
+  animation: slide-in-right 0.6s ease-out;
+}
+
+/* Glass morphism effect */
+.glass {
+  background: rgba(18, 24, 39, 0.72);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(79, 139, 255, 0.22);
+}
+
+/* Section divider */
+.section-divider {
+  height: 1px;
+  background: linear-gradient(to right, transparent, #4f8bff, transparent);
+  opacity: 0.4;
+}
+
+/* Gradient border */
+.gradient-border {
+  position: relative;
+  background: linear-gradient(#0c101a, #0c101a) padding-box;
+  border: 1px solid transparent;
+  border-image: linear-gradient(135deg, #4f8bff, #7fb4ff, #5cf0d5) 1;
+}
+
+/* Ripple effect on buttons */
+.ripple {
+  position: relative;
+  overflow: hidden;
+}
+
+.ripple::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+  transform: translate(-50%, -50%);
+  animation: ripple-animation 0.6s ease-out;
+}
+
+@keyframes ripple-animation {
+  to {
+    width: 300px;
+    height: 300px;
+    opacity: 0;
+  }
 }
